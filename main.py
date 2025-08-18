@@ -1,3 +1,7 @@
+# Calculator in Python
+# Author Lordreider
+# License: Apache License 2.0
+
 import math
 
 while True:
