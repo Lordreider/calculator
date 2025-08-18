@@ -78,4 +78,4 @@ calculator/
 
 ## 📝 Lizenz
 
-MIT License © 2025 Lordreider
+Apache License © 2025 Lordreider
