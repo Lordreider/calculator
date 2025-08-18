@@ -50,14 +50,14 @@ python main.py
 ```
 Gebe die erste Zahl ein: 9
 Welche Operation? (+, -, *, /, ^, sqrt): sqrt
-[92m3.0[0m
+3.0
 ```
 
 ```
 Gebe die erste Zahl ein: 5
 Welche Operation? (+, -, *, /, ^, sqrt): +
 Gebe die zweite Zahl ein: 7
-[92m12.0[0m
+12.0
 ```
 
 Gebe `q` ein, um den Taschenrechner zu beenden.
