@@ -42,7 +42,7 @@ pip install -r requirements.txt
 ## ▶️ Nutzung
 
 ```bash
-python calculator.py
+python main.py
 ```
 
 ### Beispiele im Terminal-Stil:
