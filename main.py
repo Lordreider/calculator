@@ -1,6 +1,7 @@
 # Calculator in Python
 # Author Lordreider
 # License: Apache License 2.0
+# Date 18.08.2025
 
 import math
 
